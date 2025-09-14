@@ -1,5 +1,7 @@
 # Comparative-Evaluation-of-RL-in-FC
 This repository contains Simulation for RL in FC
+you can use it to see the performance curves for currently trained agents 
+or carefully look for observation and actions, and Train your own agents.
 
 Requirements
 - Matlab 2024b required.
